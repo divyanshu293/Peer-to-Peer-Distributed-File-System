@@ -98,10 +98,10 @@ MIT License
 
 ## Acknowledgements
 
-- [foreverstore/p2p](https://github.com/anthdm/foreverstore) for the P2P networking library.
+- [foreverstore/p2p](https://github.com/divyanshu293/Peer-to-Peer-Distributed-File-System) for the P2P networking library.
 
 ---
 
 ## Contact
 
-For questions or suggestions, open an issue or contact [yourname@domain.com](mailto:yourname@domain.com)
+For questions or suggestions, open an issue or contact [ydivyanshu1999@gmail.com](mailto:ydivyanshu1999@gmail.com)
